@@ -201,9 +201,73 @@ button:disabled {
     font-size: 10px;
 }
 
-@media(max-width: 480px) {
+/* DISEÑO RESPONSIVO */
+@media (max-width: 768px) {
+    body {
+        padding: 8px;
+    }
+
     .chat {
-        height: 92vh;
+        width: 100%;
+        height: 95vh;
+        max-height: 95vh;
+        border-radius: 18px;
+    }
+
+    .header {
+        padding: 15px;
+    }
+
+    .header h2 {
+        font-size: 19px;
+    }
+
+    #messages {
+        padding: 12px;
+    }
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: 0;
+    }
+
+    .chat {
+        width: 100%;
+        height: 100dvh;
+        max-height: 100dvh;
+        border-radius: 0;
+        border: none;
+    }
+
+    .avatar {
+        width: 45px;
+        height: 45px;
+        font-size: 24px;
+    }
+
+    .message {
+        max-width: 95%;
+        font-size: 14px;
+    }
+
+    form {
+        padding: 10px;
+        gap: 7px;
+    }
+
+    input {
+        padding: 12px;
+        font-size: 14px;
+    }
+
+    button {
+        padding: 0 14px;
+        font-size: 13px;
+    }
+
+    .welcome {
+        font-size: 11px;
     }
 }
 </style>
